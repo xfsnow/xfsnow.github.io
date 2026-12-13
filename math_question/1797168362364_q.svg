@@ -1,0 +1,43 @@
+<svg width="500" height="400" viewBox="-25 -60 150 180" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .pt { fill: #000; }
+    .lab { font-size: 6px; font-family: sans-serif; fill: #000; }
+    .line { stroke: #222; stroke-width: 0.8; fill: none; }
+    .aux { stroke: #666; stroke-width: 0.5; stroke-dasharray: 2 2; fill: none; }
+  </style>
+
+  <!-- 镜像后坐标：A(100,0), B(0,0), C(100,100), D(40,40), F(40,0), E(40,-40), H(60,0), G(70,30) -->
+
+  <!-- △ABC -->
+  <path d="M 100 0 L 0 0 L 100 100 Z" class="line"/>
+  <!-- A 直角标记 -->
+  <path d="M 94 0 L 94 6 L 100 6" class="line"/>
+
+  <!-- DE 垂线辅助线 -->
+  <path d="M 40 -40 L 40 40" class="aux"/>
+  <!-- CE -->
+  <path d="M 100 100 L 40 -40" class="line"/>
+  <!-- DG、GH -->
+  <path d="M 40 40 L 70 30" class="line"/>
+  <path d="M 70 30 L 60 0" class="line"/>
+
+  <!-- 各点 -->
+  <circle cx="100" cy="0" r="1.8" class="pt"/>
+  <circle cx="0" cy="0" r="1.8" class="pt"/>
+  <circle cx="100" cy="100" r="1.8" class="pt"/>
+  <circle cx="40" cy="40" r="1.8" class="pt"/>
+  <circle cx="40" cy="0" r="1.8" class="pt"/>
+  <circle cx="40" cy="-40" r="1.8" class="pt"/>
+  <circle cx="60" cy="0" r="1.8" class="pt"/>
+  <circle cx="70" cy="30" r="1.8" class="pt"/>
+
+  <!-- 正向文字标签，G 标签上移 -->
+  <text x="104" y="-4" class="lab">A</text>
+  <text x="-8" y="-4" class="lab">B</text>
+  <text x="104" y="106" class="lab">C</text>
+  <text x="34" y="44" class="lab">D</text>
+  <text x="34" y="-4" class="lab">F</text>
+  <text x="34" y="-44" class="lab">E</text>
+  <text x="66" y="-5" class="lab">H</text>
+  <text x="74" y="26" class="lab">G</text>
+</svg>

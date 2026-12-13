@@ -1,7 +1,15 @@
 var math_question = {
-  "exportTime": "2026-06-24T11:45:18.619Z",
+  "exportTime": "2026-12-13T13:32:07.103Z",
   "description": "数学题库数据",
   "questions": [
+    {
+      "id": 1797168362364,
+      "title": "初二数学舞台赛第11期_直角三角形中的直角",
+      "content": "在 $\\triangle ABC$ 中，$AB=AC,\\angle CAB=90^\\circ$，点 $D$ 在边 $BC$ 上（不与点 $B$ 重合），作点 $D$ 关于直线 $AB$ 的对称点 $E$，连接 $DE$，交边 $AB$ 于点 $F$；连接 $CE$，取线段 $CE$ 的中点 $G$；在边 $AB$ 上取点 $H$，使得 $AH=BF$，连接 $DG$、$GH$。\n（1）求证：$AH=EF$；\n（2）求 $\\angle DGH$ 的大小。\n\n![img](1797168362364_q.svg)",
+      "answer": "### (1) 证明 $(AH=EF)$\n$\\because D,E$ 关于直线 $AB$ 对称，\n$\\therefore DE\\perp AB,\\ EF=DF$。\n$\\because AB=AC,\\angle BAC=90^\\circ$，\n$\\therefore \\angle B=45^\\circ$。\n$\\because \\angle BFD=90^\\circ$，\n$\\therefore \\triangle BFD$ 为等腰直角三角形，$(BF=DF)$。\n已知 $(AH=BF)$，\n$\\therefore (AH=EF)$。\n\n### (2) 证明 $\\angle DGH=90^\\circ$\n\n![img](1797168362364_a.svg)\n延长 $DG$ 到 $M$，使 $(GM=DG)$，连接 $CM$。\n在 $\\triangle EGD$ 和 $\\triangle CGM$ 中：\n$$\n\\begin{cases}\nEG=CG \\\\\n\\angle EGD=\\angle CGM \\\\\nDG=MG\n\\end{cases}\n$$\n$\\therefore \\triangle EGD \\cong \\triangle CGM \\ (\\text{SAS})$。\n$\\therefore CM=DE,\\ \\angle DEG=\\angle MCG$，\n$\\therefore CM\\parallel DE$。\n$\\because DE\\perp AB$，$\\therefore CM\\perp AB$。\n\n由 (1)，$(DE=2AH)$，所以 $(CM=2AH)$。\n设 $CM$ 交 $AB$ 于 $N$，则 $CN\\perp AB$。\n$\\because AC\\perp AB$，$\\therefore A,(C,N)$ 在同一条竖直线上，$(AC=AB)$。\n$\\because (AH=BF)$，\n$$HN=AN-AH,\\quad DF=BF$$\n$AN=(AC=AB)$，$(FN=AF)$，可得 $(HN=DF)$。\n又 $NM=CM-CN=2AH-AB$，$(AH=BF)$，$(AB=AF+BF)$，\n$\\therefore NM=AF-BF$。\n$\\because HF=AF-AH=AF-BF$，\n$\\therefore NM=HF$。\n\n在 $\\triangle HNM$ 和 $\\triangle DFH$ 中：\n$$\n\\begin{cases}\n(HN=DF) \\\\\n\\angle HNM=\\angle DFH=90^\\circ \\\\\nNM=FH\n\\end{cases}\n$$\n$\\therefore \\triangle HNM \\cong \\triangle DFH \\ (\\text{SAS})$。\n$\\therefore (HM=DH),\\ \\angle HMN=\\angle DHF$。\n$\\because G$ 是 $DM$ 中点，等腰 $\\triangle DHM$ 三线合一，\n$\\therefore GH\\perp DG$，即\n$$\\angle DGH=90^\\circ.$$",
+      "category": "geometry",
+      "difficulty": "hard"
+    },
     {
       "id": 1782301513070,
       "title": "包含菱形的四边形面积",
